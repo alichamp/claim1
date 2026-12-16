@@ -1,9 +1,0 @@
-.site-header { height: 82px; max-width: 1240px; width: calc(100% - 96px); margin: auto; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid rgba(255,255,255,.17); position: absolute; z-index: 2; left: 50%; transform: translateX(-50%); color: white; }
-.wordmark { color: white; text-decoration: none; display: flex; align-items: center; gap: 10px; font-weight: 700; letter-spacing: 2px; font-size: 13px; }
-.wordmark-mark { width: 30px; height: 30px; display: grid; place-items: center; border: 1px solid #e1f06a; color: #e1f06a; font: 19px Georgia,serif; }
-.wordmark small { display: block; color: #b2b9b3; letter-spacing: 3px; font-size: 8px; margin-top: 3px; }
-.main-nav { display: flex; gap: 38px; margin-left: auto; margin-right: 38px; }
-.main-nav a { color: #e4e8e4; text-decoration: none; font-size: 12px; transition: color .2s; }
-.main-nav a:hover { color: #e1f06a; }
-.header-cta { min-width: 146px; padding: 11px 13px; font-size: 11px; }
-@media(max-width:680px) { .site-header { width: calc(100% - 40px); height: 72px; } .main-nav { display: none; } .header-cta { min-width: 120px; gap: 12px; } }

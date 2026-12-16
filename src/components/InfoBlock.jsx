@@ -1,8 +1,8 @@
 import Button from './Button'
-import './InfoBlock.css'
+import styles from './InfoBlock.module.css'
 
 function InfoBlock({ items }) {
-  return <section className="services section-wrap" id="services"><div className="services-heading"><div><p className="eyebrow">ЧЕМ МЫ ПОМОГАЕМ</p><h2>Работаем с тем,<br />что определяет будущее.</h2></div><p className="services-summary">От первого вопроса до внедрения изменений — рядом на каждом этапе.</p></div><div className="service-list">{items.map((item) => <article className="service-item" key={item.number}><span className="service-number">{item.number}</span><div className="service-copy"><h3>{item.title}</h3><p>{item.text}</p></div><img className="service-photo" src={item.image} alt="" loading="lazy"/><Button variant="outline" href="#contact" className="service-button">Подробнее</Button></article>)}</div></section>
+  return <section className={styles.services} id="services"><div className={styles.servicesHeading}><div><p className={styles.eyebrow}>ЧЕМ МЫ ПОМОГАЕМ</p><h2>Работаем с тем,<br />что определяет будущее.</h2></div><p className={styles.servicesSummary}>От первого вопроса до внедрения изменений — рядом на каждом этапе.</p></div><div className={styles.serviceList}>{items.map((item) => <article className={styles.serviceItem} key={item.number}><span className={styles.serviceNumber}>{item.number}</span><div className={styles.serviceCopy}><h3>{item.title}</h3><p>{item.text}</p></div><img className={styles.servicePhoto} src={item.image} alt="" loading="lazy"/><Button variant="outline" href="#contact" className={styles.serviceButton}>Подробнее</Button></article>)}</div></section>
 }
 
 export default InfoBlock

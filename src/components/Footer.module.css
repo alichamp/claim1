@@ -1,0 +1,15 @@
+.siteFooter { padding: 48px max(calc((100% - 1160px)/2), 7.5%) 20px; color: #e6ebe5; background: #17251f; }
+.footerTop { display: flex; align-items: center; justify-content: space-between; gap: 25px; padding-bottom: 44px; }
+.footerTop > p { margin: 0 auto 0 8%; color: #aebbb1; font: italic 16px/1.5 Georgia,serif; }
+.wordmark { color: white; text-decoration: none; display: flex; align-items: center; gap: 10px; font-weight: 700; letter-spacing: 2px; font-size: 13px; }
+.wordmarkMark { width: 30px; height: 30px; display: grid; place-items: center; border: 1px solid #e1f06a; color: #e1f06a; font: 19px Georgia,serif; }
+.wordmarkSmall { display: block; color: #b2b9b3; letter-spacing: 3px; font-size: 8px; margin-top: 3px; }
+.footerWordmark { flex-shrink: 0; }
+.footerBottom { display: flex; justify-content: space-between; gap: 16px; border-top: 1px solid rgba(255,255,255,.18); padding-top: 17px; color: #91a095; font-size: 8px; letter-spacing: 1.4px; }
+.footerBottom a { text-decoration: none; color: #e1f06a; }
+@media(max-width:620px) {
+  .siteFooter { padding: 38px 24px 18px; }
+  .footerTop { align-items: flex-start; flex-direction: column; padding-bottom: 32px; }
+  .footerTop > p { margin: 0; }
+  .footerBottom span:nth-child(2) { display: none; }
+}

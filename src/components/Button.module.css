@@ -1,7 +1,7 @@
 .button { display: inline-flex; align-items: center; justify-content: space-between; gap: 34px; min-width: 190px; padding: 15px 18px; border: 1px solid transparent; text-decoration: none; font-size: 13px; font-weight: 600; transition: background .2s, color .2s, transform .2s; }
 .button:hover { transform: translateY(-2px); }
 .button span { font-size: 17px; }
-.button--light { background: #e1f06a; color: #18231e; }
-.button--light:hover { background: #eff99b; }
-.button--outline { border-color: rgba(255,255,255,.45); color: white; }
-.button--outline:hover { background: white; color: #18231e; }
+.light { background: #e1f06a; color: #18231e; }
+.light:hover { background: #eff99b; }
+.outline { border-color: rgba(255,255,255,.45); color: white; }
+.outline:hover { background: white; color: #18231e; }

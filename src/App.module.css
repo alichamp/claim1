@@ -1,0 +1,25 @@
+.intro { padding-top: 90px; padding-bottom: 88px; }
+.eyebrow { color: #68766b; font-size: 10px; letter-spacing: 2.2px; font-weight: 600; margin: 0 0 19px; }
+.introGrid { display: grid; grid-template-columns: 1fr 1fr; align-items: end; gap: 40px; }
+.introGrid h2, .contact h2 { color: #203329; font: 400 clamp(38px, 5vw, 58px)/1.06 Georgia,serif; letter-spacing: -1px; margin: 0; }
+.introGrid > p { max-width: 470px; color: #647168; line-height: 1.8; font-size: 14px; margin: 0 0 4px; }
+.metrics { display: grid; grid-template-columns: repeat(3,1fr); gap: 22px; border-top: 1px solid #d8ded7; margin-top: 54px; padding-top: 22px; }
+.metrics > div { display: flex; flex-direction: column; gap: 8px; }
+.metrics strong { color: #203329; font: 400 44px Georgia,serif; }
+.metrics strong span { color: #849345; font-size: 26px; }
+.metrics small { color: #758077; font-size: 11px; }
+.sectionWrap { padding-left: max(calc((100% - 1160px)/2), 7.5%); padding-right: max(calc((100% - 1160px)/2), 7.5%); }
+.contact { min-height: 340px; display: flex; align-items: center; justify-content: space-between; gap: 25px; background: #e8ece4; }
+.contactLink { color: #263a2d; text-decoration: none; border-bottom: 1px solid #9aa695; padding: 14px 0; display: flex; min-width: 200px; justify-content: space-between; font-size: 13px; }
+.contactLink span { color: #607832; font-size: 18px; }
+@media(max-width:620px) {
+  .sectionWrap { padding-left: 24px; padding-right: 24px; }
+  .intro { padding-top: 68px; padding-bottom: 68px; }
+  .introGrid { grid-template-columns: 1fr; gap: 20px; }
+  .introGrid h2 { font-size: 43px; }
+  .metrics { gap: 12px; margin-top: 38px; }
+  .metrics strong { font-size: 38px; }
+  .metrics small { font-size: 10px; line-height: 1.4; }
+  .contact { min-height: 300px; align-items: flex-start; flex-direction: column; justify-content: center; }
+  .contactLink { width: 100%; }
+}
